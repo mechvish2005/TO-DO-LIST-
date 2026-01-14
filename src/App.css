@@ -1,0 +1,327 @@
+/* Light mode (default) */
+.App {
+  text-align: center;
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding-top: 50px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.auth-form {
+  background-color: #444;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+  margin-bottom: 20px;
+}
+
+.auth-form h2 {
+  margin-bottom: 20px;
+  color: #61dafb;
+}
+
+.auth-form form {
+  display: flex;
+  flex-direction: column;
+}
+
+.auth-form input {
+  padding: 10px;
+  margin-bottom: 10px;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.auth-form button {
+  padding: 10px;
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 16px;
+}
+
+.auth-form button:hover {
+  background-color: #21b4d6;
+}
+
+.error {
+  color: #ff6b6b;
+  margin-top: 10px;
+}
+
+.header-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 800px;
+  margin-bottom: 20px;
+}
+
+.dark-mode-toggle {
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 10px;
+  border-radius: 50%;
+  transition: background-color 0.3s;
+}
+
+.dark-mode-toggle:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.App-header button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.App-header button:hover {
+  background-color: #ff5252;
+}
+
+.view-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.view-buttons button {
+  padding: 8px 16px;
+  background-color: #444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.view-buttons button.active {
+  background-color: #61dafb;
+  color: #282c34;
+}
+
+.search-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-filter input, .search-filter select {
+  padding: 8px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.todo-input input, .todo-input select {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+}
+
+.todo-input input[type="date"] {
+  width: 150px;
+}
+
+.todo-input select {
+  width: 120px;
+}
+
+.todo-input button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: #61dafb;
+  color: #282c34;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-input button:hover {
+  background-color: #21b4d6;
+}
+
+.todo-list {
+  list-style-type: none;
+  padding: 0;
+  width: 600px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  background-color: #444;
+  margin-bottom: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  transition: background-color 0.3s;
+  border-left: 5px solid #61dafb;
+}
+
+.todo-item.completed {
+  background-color: #555;
+  text-decoration: line-through;
+  opacity: 0.7;
+}
+
+.todo-item.priority-high {
+  border-left-color: #ff6b6b;
+}
+
+.todo-item.priority-medium {
+  border-left-color: #ffa500;
+}
+
+.todo-item.priority-low {
+  border-left-color: #61dafb;
+}
+
+.todo-item input[type="checkbox"] {
+  margin-right: 15px;
+  transform: scale(1.2);
+}
+
+.todo-content {
+  flex-grow: 1;
+  text-align: left;
+}
+
+.todo-content span {
+  display: block;
+  font-size: 18px;
+  margin-bottom: 5px;
+}
+
+.todo-content small {
+  color: #ccc;
+  font-size: 12px;
+  margin-right: 10px;
+}
+
+.todo-item button {
+  background-color: #ff6b6b;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.todo-item button:hover {
+  background-color: #ff5252;
+}
+
+h1 {
+  margin-bottom: 30px;
+  color: #61dafb;
+}
+
+/* Dark mode */
+.dark-mode .App-header {
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+}
+
+.dark-mode .auth-form {
+  background-color: #333;
+}
+
+.dark-mode .view-buttons button {
+  background-color: #333;
+  color: #e0e0e0;
+}
+
+.dark-mode .view-buttons button.active {
+  background-color: #61dafb;
+}
+
+.dark-mode .search-filter input, .dark-mode .search-filter select {
+  background-color: #333;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+
+.dark-mode .todo-input input, .dark-mode .todo-input select {
+  background-color: #333;
+  color: #e0e0e0;
+  border: 1px solid #555;
+}
+
+.dark-mode .todo-item {
+  background-color: #333;
+}
+
+.dark-mode .todo-item.completed {
+  background-color: #444;
+}
+
+.dark-mode .todo-content small {
+  color: #aaa;
+}
+
+.auth-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.auth-toggle {
+  background: none;
+  border: none;
+  color: #61dafb;
+  cursor: pointer;
+  text-decoration: underline;
+  margin-top: 10px;
+}
+
+.auth-toggle:hover {
+  color: #21b4d6;
+}
+
+.header-buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.logout-button {
+  background-color: #ff6b6b !important;
+}
+
+.logout-button:hover {
+  background-color: #ff5252 !important;
+}
